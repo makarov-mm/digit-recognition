@@ -15,7 +15,7 @@
     <AnalysisLevel>latest-recommended</AnalysisLevel>
   </PropertyGroup>
 
-  <!-- Никаких внешних NuGet-зависимостей: System.Drawing и WinForms входят в Windows Desktop SDK,
-       OpenGL берётся напрямую из opengl32.dll через source-generated P/Invoke (см. Gl.cs). -->
+  <!-- The Windows Desktop SDK provides System.Drawing and WinForms.
+       Gl.cs calls opengl32.dll directly via source-generated P/Invoke. -->
 
 </Project>
